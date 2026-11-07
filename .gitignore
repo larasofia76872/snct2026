@@ -1,0 +1,6 @@
+.env
+.DS_Store
+Thumbs.db
+/vendor/
+/storage/logs/*
+!/storage/logs/.gitkeep
